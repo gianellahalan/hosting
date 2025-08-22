@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <link rel="stylesheet" href="css/styles.css">
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Imperial+Script&family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=PT+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Quicksand:wght@300..700&family=Raleway:ital,wght@0,100..900;1,100..900&family=Tangerine:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Imperial+Script&family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=PT+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Quicksand:wght@300..700&family=Raleway:ital,wght@0,100..900;1,100..900&family=Tangerine:wght@400;700&display=swap" rel="stylesheet">
+    <title>Pregunta 1</title>
+  </head>
+  <body>
+    <main class="preguntasMain">
+      <div>
+        <h1>Esta atalaya habla de 4 hermanos, ¿quiénes son?</h1>
+
+        <div class="preguntas">
+          <button onclick="verificarRespuesta('a')">Jonathan, Gabriel, Christofer y Jorge</button>
+          <button onclick="verificarRespuesta('b')">Fernando, Pablo, Jorge Luis y Cristian</button>
+          <button onclick="verificarRespuesta('c')">Rubén, Simeón, Leví y Judá</button>
+        </div>
+      </div>
+      
+      <script>
+        function verificarRespuesta(opcion) {
+          if (opcion === "c") {
+            // Respuesta correcta
+            window.location.href = "ganaste.html";
+            } else {
+            // Respuesta incorrecta
+            window.location.href = "perdiste.html";
+            }
+          }
+      </script>
+    </main>
+  </body>
+</html>

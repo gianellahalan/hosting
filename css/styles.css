@@ -1,0 +1,221 @@
+/*-------------------------GENERAL-------------------------*/
+
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    display: flex;
+    align-items: center;
+    background-color: #292929;
+    font-family: quicksand, helvetica, arial;
+    color: white;
+    font-size: 16px;
+}
+
+main{
+    display: flex;
+    align-items: center;
+    width: 360px;
+    min-height: 520px;
+    margin: 30px auto;
+    padding: 5px;
+    border: 3px double white;
+}
+
+.cursiva{
+    font-family: tangerine;
+    font-size: 50px;
+}
+
+#divJugar:hover, #aAceptar:hover, #juegoContenido a:hover, .preguntas button:hover, #aIntentarDeNuevo:hover, #reclamarPremio:hover{
+    background-color: #42649a;
+}
+
+
+/*-------------------------INDEX-------------------------*/
+
+#indexContenido{
+    text-align: center;
+}
+
+#indexContenido h1, #indexContenido p{
+    margin-bottom: 50px;
+}
+
+#divJugar{
+    width: 180px;
+    height: 40px;
+    border: 1px solid #4a6da7;
+    background-color: #4a6da7;
+    text-align: center;
+    border-radius: 25px;
+    margin: auto;
+    align-content: center;
+}
+
+#aJugar{
+    text-decoration: none;
+    color: white;
+    font-size: 20px;
+}
+
+/*-------------------------REGLAS-------------------------*/
+
+#reglasContenido h1{
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+.reglas{
+    margin: 15px;
+}
+
+#ojo{
+    margin: 30px 15px;
+    text-align: center;
+}
+
+#aAceptar, #noAsecto{
+    padding: 10px;
+    border-radius: 25px;
+    text-decoration: none;
+    text-align: center;
+    color: white;
+    margin: 5px auto;
+}
+
+#aAceptar{
+    width: 250px;
+    border: 1px solid #4a6da7;
+    background-color: #4a6da7;
+}
+
+#noAsecto{
+    background-color: red;
+    border: none;
+    height: 46px;
+    width: 270px;
+    font-size: 16px;
+    font-family: quicksand, helvetica, arial;
+}
+
+#noAsecto:hover{
+    background-color: rgb(201, 0, 0);
+}
+
+#botonesReglas{
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+}
+
+#mensaje{
+    margin: 20px;
+    position: fixed;
+    text-align: center;
+}
+
+/*-------------------------JUEGO-------------------------*/
+
+#juegoContenido{
+    text-align: center;
+    margin: auto;
+}
+
+#juegoContenido h1{
+    margin-bottom: 20px;
+}
+
+#cartas{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+}
+
+#juegoContenido a{
+    text-decoration: none;
+    color: white;
+    border: 1px solid #4a6da7;
+    background-color: #4a6da7;
+    padding: 25px;
+    font-size: 65px;
+}
+
+
+/*-------------------------PREGUNTAS-------------------------*/
+
+.preguntasMain div h1{
+    text-align: center;
+    margin-bottom: 15px;
+    font-size: 24px;
+}
+
+.preguntas{
+    display: flex;
+    flex-direction: column;
+    justify-items: center;
+}
+
+.preguntas button{
+    width: 300px;
+    color: white;
+    border: 1px solid #4a6da7;
+    background-color: #4a6da7;
+    padding: 10px;
+    margin: 10px auto;
+    font-size: 16px;
+}
+
+/*-------------------------PERDISTE-GANASTE-------------------------*/
+
+#perdisteContenido, #ganasteContenido{
+    margin: auto;
+    text-align: center;
+}
+
+.papa{
+    width: 200px;
+    height: 200px;
+    margin: 20px;
+    border-radius: 150px;
+}
+
+#perdisteContenido p, #ganasteContenido p{
+    margin-bottom: 30px;
+}
+
+#perdisteContenido h1, #ganasteContenido h1{
+    font-size: 26px;
+}
+
+#aIntentarDeNuevo, #reclamarPremio{
+    padding: 10px;
+    border: 1px solid #4a6da7;
+    background-color: #4a6da7;
+    border-radius: 25px;
+    text-decoration: none;
+    text-align: center;
+    color: white;
+}
+
+#perdisteFrases{
+    font-size: 12px;
+}
+
+/*-------------------------PREMIO-------------------------*/
+
+#premioContenido{
+    text-align: center;
+    margin: auto;
+}
+
+#valeFt{
+    width: 300px;
+    height: 150px;
+}
+.cong{
+    width:300px;
+    margin-bottom: 20px;
+}
